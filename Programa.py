@@ -1,4 +1,4 @@
-def info():
+def informacion():
     print('Bienvenido al programa de registros de ventas "ClubManager", a continuacion ingrese la informacion solicitada para comenzar a registrar sus ventas.')
     print("--- Ingreso de datos ---")
 
@@ -29,11 +29,12 @@ def entrada():
     while cantidad < 1 or cantidad >= 10:
         print("ERROR! | CANTIDAD FUERA DE RANGO: Asegurese de que su numero sea valido (entre 1 y 9). Intente nuevamente:")
         cantidad = int(input("Ingrese la cantidad de entradas: "))
+
     cont = 0
     while cont != cantidad:
         cont = cont + 1
 
-        print("Opciones de entrada:") 
+        print("Opciones de entrada:")
         print("1) Entrada para mujer")
         print("2) Entrada para hombre")
         genero = int(input("Ingrese su opcion: "))
@@ -44,18 +45,26 @@ def entrada():
 
         if genero == 1:
             print("Valor de entrada (M): $10.000")
-            consumo = int(input('Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición'))
-            while consumo < 1 or consumo > 3:
-                print("ERROR, NÚMERO FUERA DE RANGO")
-                consumo = int(input('Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición'))
-            if consumo == 1:
-                #ir a funcion consumo
-            else:
-                #poner instruccion #guardar en la matriz / para el total vendido y el num de vendedor 
-            
-    
+        else:
+            print("Valor de entrada (H): $12.000")
+
+        consumo = int(input('Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición: '))
+        while consumo != 0 and consumo != 1:
+            print("ERROR, NÚMERO FUERA DE RANGO")
+            consumo = int(input('Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición: '))
+
+        if consumo == 1:
+            print("Se agrego consumición.")
+            # ir a funcion consumo
+        else:
+            print("No se agrego consumición.")
+
+        # aqui instruccion #guardar en la matriz / para el total vendido y el num de vendedor
+
+    return cantidad
+
 #Programa Principal
-info()
+informacion()
 num_vendedor = numvendedor()
 opcion_venta = venta()
 if opcion_venta == 1:
