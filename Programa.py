@@ -44,14 +44,14 @@ def entrada():
 
         if genero == 1:
             print("Valor de entrada (M): $10.000")
-            consumo = int(input("Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición"))
+            consumo = int(input('Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición'))
             while consumo < 1 or consumo > 3:
                 print("ERROR, NÚMERO FUERA DE RANGO")
-                consumo = int(input("Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición"))
+                consumo = int(input('Ingrese "0" si no quiere consumición. Ingrese "1" si quiere consumición'))
             if consumo == 1:
                 #ir a funcion consumo
             else:
-                #guardar en la matriz / para el total vendido y el num de vendedor 
+                #poner instruccion #guardar en la matriz / para el total vendido y el num de vendedor 
             
     
 #Programa Principal
