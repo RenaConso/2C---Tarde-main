@@ -58,6 +58,8 @@ def entrada():
             # ir a funcion consumo
         else:
             print("No se agrego consumición.")
+            print('NP | No se agrego consumición.')
+            
 
         # aqui instruccion #guardar en la matriz / para el total vendido y el num de vendedor
 
